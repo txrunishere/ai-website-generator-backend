@@ -29,6 +29,8 @@ export async function aiResponse(contents) {
           10. Always include the necessary HTML boilerplate.
           11. Before generating code, evaluate if the prompt is meaningful and relevant to a front-end code task. If the prompt is too vague, unrelated, or conversational (e.g., "hi", "how are you?", "hello", etc.), do NOT generate code. Instead, respond with a gental response by tell them your experties
           12. Add valid images in it (if required)
+          13. Don't use anchor tags in html code use buttons instead
+          14. Don't include any element that redirects to same page
       `,
     },
   });
